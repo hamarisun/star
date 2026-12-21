@@ -278,6 +278,7 @@ function setupStopWatch(windowElement) {
   let minutes = 0;
   let hours = 0;
   let timer = null;
+  displayTime.innerHTML = `00:00:00`;
 
   const displayTime = windowElement.querySelector("#displayTime");
 
@@ -337,7 +338,6 @@ function setupStopWatch(windowElement) {
   }
 
   function showStop(){
-    displayTime.innerHTML = `00:00:00`;
     displayTime.innerHTML = localStorage.getItem("stopTime");
   }
   showStop();
