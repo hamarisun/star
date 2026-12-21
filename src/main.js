@@ -337,6 +337,7 @@ function setupStopWatch(windowElement) {
   }
 
   function showStop(){
+    displayTime.innerHTML = `00:00:00`;
     displayTime.innerHTML = localStorage.getItem("stopTime");
   }
   showStop();
